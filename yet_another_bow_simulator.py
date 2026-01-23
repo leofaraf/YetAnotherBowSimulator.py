@@ -8,6 +8,6 @@ ax_spd = fig.add_subplot(122)
 
 ax_traj.set_title("Arrow 3D trajectory")
 
-ax_spd.set_title("Speed integral")
+ax_spd.set_title("∫|v(t)|dt Riemann sum (P=10) or Length of Path")
 
 plt.show()
